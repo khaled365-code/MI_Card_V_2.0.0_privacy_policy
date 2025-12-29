@@ -1,0 +1,62 @@
+MIA Card is committed to protecting your privacy. This Privacy Policy explains how our mobile application collects, uses, and discloses information to provide you with our services
+1. Information We Collect
+We collect the following types of information to provide and improve our services:
+A. Personal Information When you register or use the app, we may collect:
+•
+Identity Data: Full Name, National ID/Card Number, and Date of Birth.
+•
+Contact Data: Address.
+•
+Account Data: Password (encrypted) and Profile information.
+B. Location Information
+•
+We request access to your Precise Location (Fine Location) to help you find the nearest service branches, affiliated brands, and offers around you.
+•
+Location data is used while the app is in use.
+C. Device and Technical Information
+•
+Device ID: We collect a unique device identifier (Device ID) to secure your account and prevent fraud.
+•
+Device Token: Used to send you push notifications regarding transaction updates or new offers.
+•
+App Usage: Interaction with features like Favorites, Search, and Rated Brands.
+2. How We Use Your Information
+We use the collected data for the following purposes:
+•
+Authentication: To verify your identity and manage your account (Login, Register, Forget Password).
+•
+Service Delivery: To facilitate transactions, create orders, and activate discounts at affiliated brands.
+•
+Location Services: To show "Nearest Branches" and map visualizations.
+•
+Communication: To send important notifications, transaction receipts, or support messages.
+•
+Support: To assist you via the "Call Us" or "Contact" features.
+3. Permissions
+The app requires the following specific permissions on your Android device:
+•
+Location (ACCESS_FINE_LOCATION): Required for map features and locating nearby services.
+•
+Internet (INTERNET): Required to communicate with our secure servers (mia.gov.eg).
+•
+Phone (CALL_PHONE / Intent): To allow you to dial support numbers directly from the app.
+4. Data Retention and Deletion
+•
+We retain your personal data as long as your account is active to provide our services.
+•
+Account Deletion: You have the right to request the deletion of your account. This can be done directly within the application via the "Delete Account" feature (found in the Profile/Edit Profile section) or by contacting our support team. Upon deletion, your personal data will be removed from our active databases.
+5. Data Security
+We implement appropriate security measures to protect your data:
+•
+All data transmitted between the app and our servers is encrypted using HTTPS/TLS.
+•
+Sensitive local data is stored securely using industry-standard encryption methods.
+
+• Maps: To display geographic information.
+•Push Notifications: To deliver alerts to your device.
+7. Changes to This Policy
+We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.
+8. Contact Us
+If you have any questions about this Privacy Policy, please contact us at:
+•
+Email: [pr.mia.eg@gmail.com]
